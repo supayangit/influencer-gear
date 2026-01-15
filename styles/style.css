@@ -3,8 +3,13 @@
 .font-poppins{
    font-family: "Poppins", sans-serif;
 }
+h1{
+    font-size: 52px;
+    line-height: 70px;
+    padding: 0;
+    margin: 0;
+}
 header{
-    display: flex;
     justify-content: space-between;
     margin: 80px 120px;
     align-items: center;
@@ -26,4 +31,51 @@ ul.nav-links, .nav-icons{
     font-size: 16px;
     font-weight: 600;
     text-decoration: none;
+    color: #3A3A3A;
+}
+h1, h2, p{
+    color: #3A3A3A;
+}
+/* banner style */
+.banner{
+    gap: 130px;
+    padding: 0 120px;
+}
+.banner-text, .banner-image{
+    max-width: 50%;
+}
+.banner-text h1, .banner p{
+    margin-bottom: 16px;
+}
+.btn-primary{
+    background-color: #E02C6D;
+    padding: 10px 24px;
+    border: none;
+    border-radius: 41px;
+    font-size: 16px;
+    font-weight: 800;
+    color: #ffffff;
+}
+.banner-image{
+    border: 3px solid #F1E4FF;
+    width: 475px;
+    height: 475px;
+    border-radius: 50%;
+    position: relative;
+}
+.banner-circle{
+    width: 332px;
+    height: 332px;
+    background-color: #F1E4FF;
+    border-radius: 50%;
+    margin: auto;
+    inset: 0;
+    z-index: 1;
+    position: absolute;
+}
+.banner-image img{
+    margin: auto;
+    inset: 0;
+    z-index: 2;
+    position: absolute;
 }
